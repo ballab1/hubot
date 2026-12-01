@@ -14,7 +14,7 @@ if [ $# -eq 0 ]; then
 #    touch /root/.config/configstore/insight-yo.json
 #    chmod g+rwx /root/.config/configstore/insight-yo.json
 
-    lib.getUserInfo "$HUBOT_USER" 'extended' > "$info"
+    lib::getUserInfo "$HUBOT_USER" 'extended' > "$info"
 
     # running as root. Rerun this script as $HUBOT user to install hubot-slack adapter
     [ -d "$HUBOT_HOME" ] || mkdir -p "$HUBOT_HOME"

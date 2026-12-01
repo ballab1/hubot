@@ -1,7 +1,5 @@
 #!/bin/bash
 
-set -x
-
 cd "${HUBOT_HOME}"
-crf.fixupDirectory "${HUBOT_HOME}" "${HUBOT_UID}"
+crf::fixupDirectory "${HUBOT_HOME}" "${HUBOT_UID}"
 #[ -d bin ] && chmod a+rx bin/*
